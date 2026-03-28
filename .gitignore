@@ -1,0 +1,11 @@
+*.cmi
+*.cmo
+*.cmx
+*.o
+*.obj
+*.annot
+*.exe
+*.out
+a.out
+_build/
+.vscode/
